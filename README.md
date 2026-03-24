@@ -1,19 +1,20 @@
-## Welcome to my GitHub Profile
-### I'm Riccardo Ferraris and I'm a Software Developer
+# Hi, I'm Riccardo 👋
 
-[![Riccardo's GitHub stats](https://github-readme-stats.vercel.app/api?username=riccardo-ferraris&show_icons=true&theme=radical)](https://github.com/riccardo-ferraris/github-readme-stats)
+Full Stack Software Developer
 
-<!--
-**riccardo-ferraris/riccardo-ferraris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Tech Stack
+- React, Node.js, Express
+- Flutter, Dart
+- MongoDB, SQL
 
-Here are some ideas to get you started:
+## 📌 Projects
+- E-commerce App
+- Business Admin Platform
+- Automation Bots
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Portfolio
+https://riccardoferraris.netlify.app
+
+## 📫 Contact
+- Email: riccardoferraris.jw@gmail.com
+- LinkedIn: https://linkedin.com/in/riccardo-kevin-ferraris-104481231
